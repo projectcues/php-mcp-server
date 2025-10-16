@@ -271,4 +271,4 @@ print('GitHub result:', gh['content'][0])
 - Pass service credentials per call (`api_key`, `token`) in `arguments` instead of storing on the server.
  - Do not store service API keys on the server. VBOUT tools require `arguments.api_key` and will return `Missing api_key` if omitted. No config-based fallback is used.
 - Respect rate limits; 60 requests/min default, adjustable in `public/index.php`.
-- Validate tool inputs according to each tool’s `inputSchema` from `tools/list`.
+- Validate tool inputs according to each tool’s `inputSchema` from `tools/list`.# php-mcp-server
