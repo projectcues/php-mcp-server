@@ -1,0 +1,14 @@
+[16-Oct-2025 02:09:21 UTC] ToolLoader: matchedPrefix=MCP\ baseDir=/Users/lordalmighty/Downloads/php-mcp-sample-only/vendor/composer/../../src subPath=Tools toolDirectory=/Users/lordalmighty/Downloads/php-mcp-sample-only/src/Tools
+[16-Oct-2025 02:09:21 UTC] ToolLoader: including /Users/lordalmighty/Downloads/php-mcp-sample-only/src/Tools/SampleTools.php
+[16-Oct-2025 02:09:21 UTC] Tool discovery count=4
+[16-Oct-2025 02:09:21 UTC] Register tool=sample_echo
+[16-Oct-2025 02:09:21 UTC] Register tool=sample_time
+[16-Oct-2025 02:09:21 UTC] Register tool=weather_current
+[16-Oct-2025 02:09:21 UTC] Register tool=github_repo_info
+[16-Oct-2025 02:09:27 UTC] ToolLoader: matchedPrefix=MCP\ baseDir=/Users/lordalmighty/Downloads/php-mcp-sample-only/vendor/composer/../../src subPath=Tools toolDirectory=/Users/lordalmighty/Downloads/php-mcp-sample-only/src/Tools
+[16-Oct-2025 02:09:27 UTC] ToolLoader: including /Users/lordalmighty/Downloads/php-mcp-sample-only/src/Tools/SampleTools.php
+[16-Oct-2025 02:09:27 UTC] Tool discovery count=4
+[16-Oct-2025 02:09:27 UTC] Register tool=sample_echo
+[16-Oct-2025 02:09:27 UTC] Register tool=sample_time
+[16-Oct-2025 02:09:27 UTC] Register tool=weather_current
+[16-Oct-2025 02:09:27 UTC] Register tool=github_repo_info

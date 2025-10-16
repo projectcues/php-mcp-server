@@ -1,0 +1,13 @@
+{
+    "name": "projectcues/vbout-mcp-lamp",
+    "description": "A Vbout MCP server for LAMP stacks.",
+    "autoload": {
+        "psr-4": {
+            "MCP\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=8.0",
+        "guzzlehttp/guzzle": "^7.0"
+    }
+}
